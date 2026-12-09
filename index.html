@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Dashboard MPCC Tarakan</title>
+  <!-- Logo di tab browser & ikon saat "Tambahkan ke Layar Utama" (repository GitHub harus Public) -->
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/fippo720/mpcctarakan/main/Desain%20tanpa%20judul.png">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/fippo720/mpcctarakan/main/Desain%20tanpa%20judul.png">
+  <style>
+    html,body{margin:0;padding:0;height:100%;background:#0b0b10;overflow:hidden}
+    /* 100dvh = tinggi layar HP yang terlihat (ikut berubah saat address bar Chrome muncul/hilang) */
+    iframe{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;border:0;display:block;background:#0b0b10}
+    .fallback{position:fixed;left:0;right:0;bottom:16px;text-align:center;font:13px system-ui,sans-serif;color:#ffffff99}
+    .fallback a{color:#ff2a4a}
+    /* Di HP dashboard tampil terang (mode aplikasi), jadi latar saat memuat ikut terang */
+    @media(max-width:767px){html,body,iframe{background:#f3f4f6}}
+  </style>
+</head>
+<body>
+  <!-- URL Web App Apps Script (deployment aktif). Jika membuat deployment BARU, ganti URL ini (2 tempat). -->
+  <iframe id="app"
+          src="https://script.google.com/macros/s/AKfycbw11E96pqETfmjyHi6i_n3gP1qFY5iaYEOcIqwtZl2ha126Fhe69eup_-sCqhxYYfvV6g/exec"
+          title="Dashboard MPCC Tarakan"
+          allow="clipboard-write"></iframe>
+  <noscript><p class="fallback">Aktifkan JavaScript, atau <a href="https://script.google.com/macros/s/AKfycbw11E96pqETfmjyHi6i_n3gP1qFY5iaYEOcIqwtZl2ha126Fhe69eup_-sCqhxYYfvV6g/exec">buka langsung di sini</a>.</p></noscript>
+</body>
+</html>
